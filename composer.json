@@ -1,0 +1,20 @@
+{
+    "name": "yotta/downloader",
+    "description": "A persistent downloader server script that downloads content from a given resource, it is persistent in the sense that if the download is interrupted it continues from where it stops next time",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Beloved"
+        }
+    ],
+    "minimum-stability": "stable",
+    "autoload": {
+        "psr-4": {
+            "Yotta\\": "src/"
+        }
+    },
+    "require": {
+        "monolog/monolog": "2.0.*"
+    }
+}

@@ -1,0 +1,109 @@
+.yotta-body, .yotta-body *{box-sizing: border-box; word-break:break-word; word-wrap: break-word; margin: 0}
+
+/*positions*/
+.yotta-left{left:0}
+.yotta-top{top:0}
+.yotta-right{right:0}
+.yotta-bottom{bottom:0}
+.yotta-absolute{position:absolute}
+.yotta-fixed{position:fixed}
+.yotta-relative{position:relative}
+.yotta-static{position: static}
+
+/*content box and dimensions*/
+.yotta-none{display:none}
+.yotta-inline{display:inline}
+.yotta-block{display:block}
+.yotta-flex{display:flex}
+.yotta-hfull{min-height:100vh}
+.yotta-full-width{width:100%}
+.yotta-full-height{height:100%}
+.yotta-column{flex-direction: column;}
+.yotta-hcenter{justify-content: center;}
+.yotta-vcenter{align-items: center;}
+.yotat-vend{align-items: flex-end;}
+.yotta-apart{justify-content:space-between}
+.yotta-space-around{justify-content: space-around;}
+.yotta-space-evenly{justify-content: space-evenly;}
+.yotta-flex-end{justify-content:flex-end}
+.yotta-flex-start{justify-content: flex-start}
+.yotta-flex-gap{gap: 1rem}
+.yotta-flex-minor-gap{gap: .5rem}
+
+/*text and inline content layout and typography*/
+.yotta-left-text{text-align: left}
+.yotta-center-text{text-align: center;}
+.yotta-right-text{text-align: right;}
+.yotta-bold-text{font-weight: bold;}
+.yotta-normal-text{font-weight: normal !important;}
+.yotta-small-text{font-size: .8rem}
+.yotta-medium-text{font-size: 1.5rem;}
+.yotta-big-text{font-size: 2rem}
+.yotta-oneline{word-break: normal; white-space: nowrap; overflow: hidden;}
+.yotta-ellipsis{text-overflow: ellipsis;}
+.yotta-underline{text-decoration: underline;}
+
+/*margins and padding*/
+.yotta-space-up{margin-top: 1rem;}
+.yotta-space-down{margin-bottom: 1rem}
+.yotta-space-left{margin-left: 1rem}
+.yotta-space-right{margin-right: 1rem}
+.yotta-auto-margin{margin:auto;}
+/*padding*/
+.yotta-minor-pad{padding: .5rem}
+.yotta-pad{padding: 1rem;}
+
+/*border*/
+.yotta-no-border{border:none}
+.yotta-round{border-radius: 50%;}
+.yotta-round-btn{
+    border-radius: 50%;
+    width: 30px;
+    height: 30px
+}
+.yotta-curved{border-radius: 25px;}
+.yotta-very-curved{border-radius: 50px}
+.yotta-bit-curved{border-radius: 8px}
+
+/*icons*/
+.yotta-icon{max-width:20px;}
+.yotta-icon.mid{max-width:30px}
+.yotta-icon.max{max-width:50px}
+
+/*legacy layout helpers*/
+.yotta-clear-fix{clear:both}
+.yotta-float-left{float:left}
+.yotta-float-right{float:right}
+
+/*misc*/
+.yotta-scroll{overflow:auto}
+.yotta-no-scroll{overflow:hidden}
+.pointer{cursor:pointer}
+.yotta-invisible{opacity:0}
+.yotta-scroll-n-view{transition: .5s;}
+.yotta-scroll-n-view.yotta-visible{opacity:1}
+.yotta-object-cover{object-fit: cover;}
+.yotta-object-contain{object-fit: contain}
+.yotta-custom-alert{z-index: 1000} /*used by basics.js*/
+*.yotta-no-hover-outline:focus{outline:none}
+
+
+/*quick components*/
+    /*toggle*/
+.toggle-container{width:40px; height:20px; border-radius: 25px; display:block;
+    background-color: #c8c8ff; display:flex; align-items: center; position:relative
+}
+.toggle-container input[type=checkbox]{border:none; opacity:0; 
+    cursor:pointer; height:100%; width:100%; margin:0; padding:0;
+    box-sizing: border-box; z-index:1; position: absolute;
+}
+.toggle-container span.round{background-color: #fff; height:20px; width:20px;
+    transition:.5s; position:absolute; left:0
+}
+.toggle-container input[type=checkbox]:checked + span.round{
+    background-color: #7755cc; transform:translate(20px,0)
+}
+@keyframes fade{
+    50%{opacity:0.3}
+    100%{opacity:1}
+}

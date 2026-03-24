@@ -1,0 +1,123 @@
+.yotta-window{height:100%; width:100%; position:fixed; z-index:100}
+.yotta-option-elem{position: relative; background-color: #fff; transition: none; height:auto; max-height: 300px;
+z-index:5; border-radius: 8px; overflow: auto;}
+.yotta-option-elem .yotta-option{gap:5%; border-radius: 25px; margin-top: 7px; padding: 5%}
+.yotta-pointy{transform: rotate(45deg); top:-4px; left:4px; transition: none;}
+.yotta-option-elem-ss{
+    background-color: #fff; border-radius: 25px 25px 0px 0px; transition:none; max-height:80%;
+    overflow: auto; height:auto; max-width: 100vw; z-index: 5
+}
+
+/*semi tab*/
+.yotta-semitab{width: 100%; max-width: 500px; height: 100%; overflow: auto; margin: auto; z-index: 5; position: relative;
+padding: 2%;}
+/*mini tabs*/
+.yotta-minitab{
+    width:100%; overflow:auto; max-height:90%; z-index:5; display: flex; flex-direction: column;
+    background-color: #fff; padding:1%; border-radius: 25px; 
+    box-shadow: 0px 0px 2px 0px #555;
+}
+.yotta-minitab .yotta-cancel-btn{
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  text-align: center;
+  position: relative;
+  z-index: 3;
+  background: transparent
+}
+.yotta-bigscreen-minitab{
+    max-width:700px; height:600px; margin:auto; position: relative; width: 90%;
+}
+.yotta-smallscreen-minitab{border-radius:25px 25px 0px 0px; padding:3%; max-width: none !important; position: absolute !important;
+min-height: 30%}
+.yotta-minitab .yotta-ss-handle .yotta-handle{
+    width: 80%; max-width: 200px; background: #444; border-radius: 25px;
+}
+
+/*confirm tabs*/
+.yotta-confirm-tab{z-index:101; border-radius: 25px; background-color: #fff; position:relative; box-shadow: 0px 0px 2px 0px #555;
+padding: 1rem}
+.yotta-confirm-tab .yotta-heading{padding: 1rem; margin: 0; font-size: 1.2rem;}
+.yotta-confirm-tab .yotta-message-box{padding: 0rem 1rem 1rem 1rem; font-size: 15px}
+.yotta-confirm-tab .yotta-actions{display: flex; justify-content: flex-end; gap: 1rem; padding: 0rem 1rem 1rem 1rem;}
+.yotta-confirm-tab .yotta-actions button{border:none; padding: .7rem 1.5rem; border-radius:25px; background-color: #000; color: #fff}
+.yotta-confirm-tab .yotta-actions button.yotta-confirm{background: #75c2af; color: #000}
+
+/*sliders*/
+.yotta-slider-container{
+    position: relative;
+}
+.yotta-slider-container .yotta-slider{
+    white-space: nowrap;
+    overflow: auto;
+    display: flex;
+    align-items: stretch;
+    gap: 1rem;
+    padding: 0 .5rem 0 .5rem;
+}
+.yotta-slider-container .yotta-slider::-webkit-scrollbar{
+    width: 0px;
+    height: 0px;
+}
+.yotta-slider-container .yotta-slider>*{
+    display: inline-block;
+    margin: 0;
+    white-space: normal;
+    max-width: none;
+    flex-shrink: 0;
+}
+.yotta-slider-container .yotta-slider-indicator-wrapper{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+.yotta-slider-container .yotta-slider-indicator{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+    overflow: auto;
+    max-width: 70px;
+    scrollbar-width: 0px;
+    width: 100%;
+    margin: auto
+}
+.yotta-slider-container .yotta-slider-indicator::-webkit-scrollbar{
+    width: 0px;
+    height: 0px
+}
+.yotta-slider-container .yotta-slider-indicator .yotta-item{
+    --yotta-slider-current-indicator: #75c2af;
+    width: 10px;
+    height: 10px;
+    flex-shrink: 0;
+    background: grey;
+    opacity: .5;
+    border: none
+}
+.yotta-slider-container .yotta-slider-indicator .yotta-item.yotta-current{
+    background-color: var(--yotta-slider-current-indicator); 
+    width: 20px;
+    border-radius: 25px
+}
+/*expanders*/
+.expander{background-color:#75c2af}
+.expander.left{top:0; left:0; height:100%; width:2px; cursor:w-resize}
+.expander.right{top:0; right:0; height:100%;  width:2px; cursor:e-resize}
+.expander.top{top:0; width:100%; height:2px; left:0; cursor:n-resize}
+.expander.bottom{bottom:0; width:100%; height:2px; left:0; cursor: s-resize;}
+
+/*notifications*/
+.yotta-notification{
+    background-color: #75c2af; width:90%; max-width:400px; position: fixed; top:2%; z-index:100;
+    border-radius: 25px; display: flex; padding: 1rem;
+}
+.yotta-notification .yotta-notification-top .yotta-notification-close{color:#fff; font-size:12px;
+cursor:pointer;}
+.yotta-notification .yotta-notification-message{color:#fff; font-size: 15px; padding-top: 0%; width: 100%}
+
+.yotta-shadow{
+    box-shadow: 0px 0px 2px 0px #555;
+}
